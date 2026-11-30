@@ -1,5 +1,7 @@
 # Best Tap
 
+> **Retired for now (2026-11-30).** This project is not being maintained, and card rates, fees and deals may be out of date. Confirm with the issuer before relying on them. See [PROJECT_SUMMARY.md](PROJECT_SUMMARY.md) for the original idea, where things stopped and how to pick it up again.
+
 A pilot mobile app that tells you which of your credit cards to use at the place you're standing in.
 
 - **Wallet:** pick the cards you carry from a searchable list of 37 cards. No card number, expiry or security code is ever asked for or stored.
@@ -107,7 +109,7 @@ Cards without an image show a colored tile with the issuer and card name.
 
 ## Known limits
 
-- **Last checked: 2026-11-11.** Rates for Chase Sapphire Preferred, Freedom Flex and Unlimited, Bank of America Customized Cash, Costco Anywhere Visa, Citi Double Cash, Blue Cash Preferred and Everyday were confirmed on the issuers' own pages (cards with a `verified` list in `catalog.json`). Capital One, Wells Fargo, Amex Gold and Platinum, and the store and co-brand cards were not confirmed on issuer pages and rest on review sites and Credit Karma.
+- **Last full check: 2026-11-11, with a partial update on 2026-11-26.** Rates for Chase Sapphire Preferred, Freedom Flex and Unlimited, Bank of America Customized Cash, Costco Anywhere Visa, Citi Double Cash, Blue Cash Preferred and Everyday were confirmed on the issuers' own pages (cards with a `verified` list in `catalog.json`). Capital One, Wells Fargo, Amex Gold and Platinum, and the store and co-brand cards were not confirmed on issuer pages and rest on review sites and Credit Karma.
 - Discover and Chase did not show their Q4 2026 rotating category lists when checked, so those come from earlier sources. Confirm in your account.
 - Terms change often, so confirm with the issuer before relying on a rate.
 - The public Overpass server is fine for a pilot but rate limited. A production app would use a places API.
